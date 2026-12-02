@@ -59,4 +59,8 @@ describe('map()', function () {
         expect(() => map([1, 2, 3], null)).to.throw()
     });
 
+    it('should return an empty array when given null', function() {
+        expect(map(null, multiplyByTwo)).to.deep.equal([])
+    })
+
 })
