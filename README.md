@@ -16,3 +16,8 @@ npm ci
 ```bash
 npm test
 ```
+
+## Run coverage
+```bash
+npm run coverage
+```
