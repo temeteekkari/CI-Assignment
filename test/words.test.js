@@ -18,7 +18,7 @@ describe('words()', function () {
     })
 
     it('Should throw when the input is null', function () {
-        expect(words(null)).to.throw()
+        expect(() => words(null)).to.throw()
     })
 
     it('Should return an empty array when string contains no words', function () {
