@@ -79,6 +79,10 @@ describe('clamp() ', function () {
         it('should return NaN when the number is NaN', () => {
             expect(clamp(NaN, -5, 5)).to.be.NaN
         })
+
+        it('should test true branch of number <= lower', function () {
+            expect(clamp(3, 4, 2)).to.equal(2)
+        })
     })
 
 })
