@@ -43,4 +43,12 @@ describe('toString()', function () {
         expect(toString([])).to.equal('')
     })
 
+    it('should convert symbols to a strings', function() {
+        expect(toString(Symbol.iterator)).to.equal('Symbol(Symbol.iterator)')
+    })
+
+    it('should handle null and undefined inside arrays', function() {
+        expect(toString([1, null, undefined, 2])).to.equal('1,,,2')
+    })
+
 })
