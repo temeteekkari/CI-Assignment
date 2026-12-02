@@ -11,11 +11,14 @@ jobs:
         with:
           node-version: '20'
 
-      - run: npm ci
-      - run: npm test
-      - run: npm run coverage
+      - name: Install dependencies
+        run: npm ci
+      
+      - name: Run tests and generate coverage
+        run: npm run coverage
 
-      - uses: coverallsapp/github-action@v2
+      - name: Upload coverage report
         if: always()
+        uses: coverallsapp/github-action@v2
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
