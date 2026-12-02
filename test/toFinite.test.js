@@ -59,4 +59,12 @@ describe('toFinite()', function () {
         expect(toFinite('')).to.equal(0)
     })
 
+    it('should return zero when given zero', function() {
+        expect(toFinite(0)).to.equal(0)
+    })
+
+    it('should return zero when given a non-numeric string', function() {
+        expect(toFinite('test')).to.equal(0)
+    })
+
 })
