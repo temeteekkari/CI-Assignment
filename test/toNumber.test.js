@@ -27,9 +27,9 @@ describe('toNumber()', function () {
         expect(toNumber(['1'])).to.equal(1)
     })
 
-    it('Should return 1 when input is a function', function () {
+    it('Should return NaN when input is a function', function () {
         function fn() { return 1; }
-        expect(toNumber(fn)).to.equal(1)
+        expect(toNumber(fn)).to.be.NaN
     })
 
     it('Should return 0 when input is null', function () {
